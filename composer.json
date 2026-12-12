@@ -1,0 +1,41 @@
+{
+    "name": "pustipd/ci4-sso",
+    "description": "Official CodeIgniter 4 OAuth 2.0, OpenID Connect (OIDC + PKCE), Filters, and App-to-App SDK for SSO V2 UIN Raden Fatah Palembang.",
+    "type": "library",
+    "keywords": [
+        "codeigniter",
+        "codeigniter4",
+        "ci4",
+        "sso",
+        "oauth2",
+        "oidc",
+        "pkce",
+        "uin-raden-fatah",
+        "pustipd"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "PUSTIPD UIN Raden Fatah Palembang",
+            "homepage": "https://radenfatah.ac.id"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-json": "*",
+        "ext-openssl": "*",
+        "codeigniter4/framework": "^4.3",
+        "firebase/php-jwt": "^6.4|^7.0",
+        "guzzlehttp/guzzle": "^7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pustipd\\Ci4Sso\\": "src/"
+        },
+        "files": [
+            "src/Helpers/sso_uinrf_helper.php"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
